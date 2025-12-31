@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Outcome Synthesis - Nhance Skin Aesthetics</title>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5048e5", // Indigo
+                        "emerald-accent": "#10b981", // Emerald
+                        "background-light": "#ffffff",
+                        "background-dark": "#121121",
+                        "text-main": "#121117",
+                        "text-sub": "#656487",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 300,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        /* Custom animation for arrows */
+        @keyframes flowPulse {
+            0%, 100% { opacity: 0.6; transform: translateX(0); }
+            50% { opacity: 1; transform: translateX(3px); }
+        }
+        .animate-flow {
+            animation: flowPulse 2s infinite ease-in-out;
+        }
+        @media (max-width: 1024px) {
+            .animate-flow {
+                animation: flowPulseVertical 2s infinite ease-in-out;
+            }
+            @keyframes flowPulseVertical {
+                0%, 100% { opacity: 0.6; transform: translateY(0); }
+                50% { opacity: 1; transform: translateY(3px); }
+            }
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-[#f1f0f4] dark:border-gray-800">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto w-full">
+<div class="flex items-center gap-4 text-text-main dark:text-white">
+<div class="size-8 rounded bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">spa</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Nhance Skin Aesthetics</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<nav class="flex items-center gap-8">
+<a class="text-text-main dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#">Case Studies</a>
+<a class="text-text-main dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-text-main dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+<a class="text-text-main dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<button class="flex items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold shadow-md shadow-primary/20">
+<span class="truncate">Get in Touch</span>
+</button>
+</div>
+<!-- Mobile Menu Button -->
+<button class="md:hidden p-2 text-text-main dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center justify-center w-full py-16 px-4 md:px-10">
+<!-- Headline Section -->
+<div class="max-w-4xl w-full text-center mb-16 md:mb-24 animate-fade-in-up">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/5 text-primary text-xs font-bold uppercase tracking-wide mb-6">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+                    Case Study Outcome
+                </div>
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.1] text-text-main dark:text-white tracking-tight">
+                    SEO was the tool. <br class="hidden md:block"/>
+<span class="text-emerald-500 dark:text-emerald-400">Growth</span> was the outcome.
+                </h1>
+<p class="mt-6 text-lg text-text-sub dark:text-gray-400 max-w-2xl mx-auto">
+                    By restructuring the digital foundation, we created a predictable pipeline from search intent to revenue realization.
+                </p>
+</div>
+<!-- Flow Diagram Section -->
+<div class="w-full max-w-6xl mx-auto">
+<div class="relative flex flex-col lg:flex-row items-center justify-between gap-6 lg:gap-4">
+<!-- Node 1: Search Visibility -->
+<div class="group flex flex-col items-center text-center p-6 rounded-xl bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-md transition-all duration-300 w-full max-w-[240px] z-10">
+<div class="mb-4 p-3 rounded-full bg-blue-50 dark:bg-blue-900/20 text-blue-600 dark:text-blue-400">
+<span class="material-symbols-outlined text-[32px]">visibility</span>
+</div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-1">Search Visibility</h3>
+<p class="text-sm text-text-sub dark:text-gray-400">Optimization Input</p>
+</div>
+<!-- Arrow 1 -->
+<div class="flex items-center justify-center text-primary h-12 w-12 lg:h-auto lg:w-auto transform rotate-90 lg:rotate-0 animate-flow">
+<span class="material-symbols-outlined text-4xl lg:text-5xl font-thin">arrow_right_alt</span>
+</div>
+<!-- Node 2: Traffic -->
+<div class="group flex flex-col items-center text-center p-6 rounded-xl bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-md transition-all duration-300 w-full max-w-[240px] z-10">
+<div class="mb-4 p-3 rounded-full bg-indigo-50 dark:bg-indigo-900/20 text-indigo-600 dark:text-indigo-400">
+<span class="material-symbols-outlined text-[32px]">trending_up</span>
+</div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-1">Traffic</h3>
+<p class="text-sm text-text-sub dark:text-gray-400">User Acquisition</p>
+</div>
+<!-- Arrow 2 -->
+<div class="flex items-center justify-center text-primary h-12 w-12 lg:h-auto lg:w-auto transform rotate-90 lg:rotate-0 animate-flow" style="animation-delay: 0.2s;">
+<span class="material-symbols-outlined text-4xl lg:text-5xl font-thin">arrow_right_alt</span>
+</div>
+<!-- Node 3: Leads -->
+<div class="group flex flex-col items-center text-center p-6 rounded-xl bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-md transition-all duration-300 w-full max-w-[240px] z-10">
+<div class="mb-4 p-3 rounded-full bg-purple-50 dark:bg-purple-900/20 text-purple-600 dark:text-purple-400">
+<span class="material-symbols-outlined text-[32px]">group_add</span>
+</div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-1">Leads</h3>
+<p class="text-sm text-text-sub dark:text-gray-400">Qualified Prospects</p>
+</div>
+<!-- Arrow 3 -->
+<div class="flex items-center justify-center text-primary h-12 w-12 lg:h-auto lg:w-auto transform rotate-90 lg:rotate-0 animate-flow" style="animation-delay: 0.4s;">
+<span class="material-symbols-outlined text-4xl lg:text-5xl font-thin">arrow_right_alt</span>
+</div>
+<!-- Node 4: Revenue -->
+<div class="group flex flex-col items-center text-center p-6 rounded-xl bg-white dark:bg-gray-800 border border-emerald-100 dark:border-emerald-900 shadow-lg shadow-emerald-500/5 hover:shadow-emerald-500/10 transition-all duration-300 w-full max-w-[240px] z-10 ring-1 ring-emerald-500/20">
+<div class="mb-4 p-3 rounded-full bg-emerald-50 dark:bg-emerald-900/20 text-emerald-600 dark:text-emerald-400">
+<span class="material-symbols-outlined text-[32px]">payments</span>
+</div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-1">Revenue</h3>
+<p class="text-sm text-text-sub dark:text-gray-400">Financial Growth</p>
+</div>
+</div>
+<!-- Connecting Line Background (Desktop only aesthetic touch) -->
+<div class="hidden lg:block absolute top-1/2 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-primary/20 to-transparent -z-0 -translate-y-8"></div>
+</div>
+<!-- Stats Summary (Optional enhancement for "Synthesis") -->
+<div class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-4xl border-t border-gray-100 dark:border-gray-800 pt-10">
+<div class="text-center">
+<div class="text-3xl font-bold text-text-main dark:text-white mb-1">+240%</div>
+<div class="text-sm font-medium text-text-sub uppercase tracking-wide">Organic Traffic</div>
+</div>
+<div class="text-center border-l-0 md:border-l border-r-0 md:border-r border-gray-100 dark:border-gray-800">
+<div class="text-3xl font-bold text-text-main dark:text-white mb-1">58</div>
+<div class="text-sm font-medium text-text-sub uppercase tracking-wide">Keywords on Page 1</div>
+</div>
+<div class="text-center">
+<div class="text-3xl font-bold text-emerald-500 mb-1">3.5x</div>
+<div class="text-sm font-medium text-text-sub uppercase tracking-wide">ROI Increase</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col gap-6 px-5 py-10 text-center w-full max-w-7xl mx-auto border-t border-solid border-[#f1f0f4] dark:border-gray-800 mt-auto">
+<div class="flex flex-wrap items-center justify-center gap-6">
+<a class="text-text-sub hover:text-primary transition-colors text-base font-normal leading-normal min-w-40" href="#">Privacy Policy</a>
+<a class="text-text-sub hover:text-primary transition-colors text-base font-normal leading-normal min-w-40" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-text-sub hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="text-text-sub hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+<a class="text-text-sub hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+</div>
+<p class="text-text-sub text-sm font-normal leading-normal">© 2023 RNA Marketing. All rights reserved.</p>
+</footer>
+</div>
+</body></html>
